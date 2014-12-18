@@ -3,5 +3,9 @@
 ** 検知のためのカスケードファイルは、プラグインフォルダの直下にcascade_oppai.xmlの名前で入れる。
 ** Mapnikをインストールして、mapproxy_plugin\bin\run.batにパスを通す。
 * ベクトルタイルのスタイルはsourcesのstyleにmapnikのxmlファイルを指定する
-** xmlファイルはprojectフォルダに入れる。
+** xmlファイルはprojectフォルダに入れる
 ** xmlファイルにLayerは入れない。MapとStyleのみ
+** Style名はmapproxyにする
+
+* macで標高タイル、ベクトルタイル、おっぱい山検出をするときは、homebrew　で python,numpy,scipy,opencv,mapnikをインストールして、install.sh、run.shのパスを設定する。
+** macのシステムpythonと、homebrewのpythonでビルドしたmapnikやopencvとが混在するとエラーが起きるので注意。
