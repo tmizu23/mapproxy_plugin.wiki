@@ -6,6 +6,6 @@
     * xmlファイルはprojectフォルダに入れる
     * xmlファイルにLayerは入れない。MapとStyleのみ
     * Style名はmapproxyにする
-
+    * fontを追加したいときは、こちらを参照。https://github.com/mapnik/mapnik/wiki/UsingCustomFonts
 * macで標高タイル、ベクトルタイル、おっぱい山検出をするときは、homebrew　で python,numpy,scipy,opencv,mapnikをインストールして、install.sh、run.shのパスを設定する。
     * macのシステムpythonと、homebrewのpythonでビルドしたmapnikやopencvとが混在するとエラーが起きるので注意。
