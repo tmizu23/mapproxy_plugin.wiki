@@ -4,8 +4,7 @@ Landsat8の検索機能、地理院ベクトルタイル、OSMベクトルタイ
 このプラグインは[MapProxy](http://mapproxy.org/)を利用しています。
 
 ## メニュー
-* [インストール方法](インストール方法)
-* [基本的な使い方](基本的な使い方)
+* [インストール＆起動方法](インストール＆起動方法)
 * [Landsat8 MapGeneratorの使い方](Landsat8 MapGeneratorの使い方)
 * [Landsat8 GetDataの使い方](Landsat8 GetDataの使い方)
 * [配信地図の追加方法（yamlファイルの設定）](配信地図の追加方法（yamlファイルの設定）)
