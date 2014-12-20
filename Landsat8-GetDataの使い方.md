@@ -1,4 +1,4 @@
-Landsat-8直接受信・即時公開サービス(http://landsat8.geogrid.org/l8/index.php/ja/)を利用して、検索条件により選択エリアの画像を取得することができます。
+Landsat-8直接受信・即時公開サービス[http://landsat8.geogrid.org/l8/index.php/ja/](http://landsat8.geogrid.org/l8/index.php/ja/)を利用して、検索条件により選択エリアの画像を取得することができます。
 
 1. ツールバーの「地物情報表示」ボタンで撮影エリアをクリックします。
 2. 属性情報ウインドウからアクション(Landsat8 GetData)をクリックします。
