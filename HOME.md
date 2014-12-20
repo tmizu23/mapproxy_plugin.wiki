@@ -1,7 +1,6 @@
-Mapproxy Pluginは、[エコリス地図タイル](http://map.ecoris.info)、[地理院タイル](http://portal.cyberjapan.jp/help/development/ichiran.html)、[Landsat8画像](http://landsat8.geogrid.org/l8/index.php/ja/)などの配信地図をQGISで見るためのプラグインです。
-Landsat8の検索機能、[地理院ベクトルタイル](https://github.com/gsi-cyberjapan)、[OSMベクトルタイル](https://github.com/mapzen/vector-datasource/wiki/Mapzen-Vector-Tile-Service)のレンダリング機能、おっぱい山の検出機能もあります。
-
-このプラグインは[MapProxy](http://mapproxy.org/)をフォークして[若干変更したもの](https://github.com/tmizu23/mapproxy)を利用しています。
+* Mapproxy Pluginは、[エコリス地図タイル](http://map.ecoris.info)、[地理院タイル](http://portal.cyberjapan.jp/help/development/ichiran.html)、[Landsat8画像](http://landsat8.geogrid.org/l8/index.php/ja/)などの配信地図をQGISで見るためのプラグインです。
+* Landsat8の検索機能、[地理院ベクトルタイル](https://github.com/gsi-cyberjapan)、[OSMベクトルタイル](https://github.com/mapzen/vector-datasource/wiki/Mapzen-Vector-Tile-Service)のレンダリング機能、おっぱい山の検出機能もあります。
+* このプラグインは[MapProxy](http://mapproxy.org/)をフォークして[若干変更したもの](https://github.com/tmizu23/mapproxy)を利用しています。
 
 ## メニュー
 * [インストール＆起動方法](インストール＆起動方法)
