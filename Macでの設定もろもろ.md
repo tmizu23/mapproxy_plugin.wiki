@@ -1,9 +1,10 @@
 ### installとrunはできて、レイヤは追加されるけど地図が表示されない場合
 zlibの問題かもしれません。homebrewで以下を実行してから、QGISでmapproxy plugin を再インストールしてください。
-
-> $ brew tap homebrew/dupes 
-> $ brew install zlib 
-> $ brew link --force zlib 
+```
+$ brew tap homebrew/dupes 
+$ brew install zlib 
+$ brew link --force zlib 
+```
 
 ### macで標高タイル、ベクトルタイル、おっぱい山検出、ズームレベル拡張を利用するとき
 以下の設定をしてください。
