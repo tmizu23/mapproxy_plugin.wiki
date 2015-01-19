@@ -12,4 +12,5 @@
 * [Landsat8 MapGeneratorの使い方](Landsat8 MapGeneratorの使い方)
 * [Landsat8 GetDataの使い方](Landsat8 GetDataの使い方)
 * [Macでの設定もろもろ](Macでの設定もろもろ)
+* [OSGeoLiveでの設定もろもろ](OSGeoLiveでの設定もろもろ)
 * [ToDo](ToDo)
